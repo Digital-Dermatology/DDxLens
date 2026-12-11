@@ -73,7 +73,7 @@ and compares both with the reference dermatology book.
 ### Additional source
 
 - **Reference dermatology book**: *Differential Diagnosis for the Dermatologist*,
-  Jackson and Nesbitt ([Google Scholar](ADD_LINK_HERE))
+  Jackson and Nesbitt ([Link](https://link.springer.com/book/10.1007/978-3-540-75887-7))
 
 ## DiseaseLevelAnalysis
 
