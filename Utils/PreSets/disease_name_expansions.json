@@ -1,0 +1,49 @@
+{
+  "original_entries": {
+    "lichen planus/lichenoid eruption": ["lichen planus", "lichenoid eruption"],
+    "morphea/scleroderma": ["localized scleroderma"],
+    "scc/sccis": ["squamous cell carcinoma", "squamous cell carcinoma in situ"],
+    "sjs/ten": ["stevens-johnson syndrome", "toxic epidermal necrolysis"],
+    "sk/isk": ["seborrheic keratosis", "irritated seborrheic keratosis"]
+  },
+  "abbreviation_prefixes": {
+    "akv - acrokeratosis verruciformis": ["acrokeratosis verruciformis"],
+    "cd - contact dermatitis": ["contact dermatitis"],
+    "hk - hyperkeratosis": ["hyperkeratosis"],
+    "ok - odontogenic keratocyst": ["odontogenic keratocyst"],
+    "rmsf - rocky mountain spotted fever": ["rocky mountain spotted fever"],
+    "sle - systemic lupus erythematosus-related syndrome": ["systemic lupus erythematosus"],
+    "tmep - telangiectasia macularis eruptiva perstans": ["telangiectasia macularis eruptiva perstans"]
+  },
+  "slash_and_or_splits": {
+    "abrasion and/or friction burn of lower limb without infection": ["abrasion of lower limb", "friction burn of lower limb"],
+    "abrasion and/or friction burn of thigh without infection": ["abrasion of thigh", "friction burn of thigh"],
+    "post-sunburn peeling/superficial desquamation": ["post-sunburn peeling", "superficial desquamation"],
+    "wound/abrasion": ["wound", "abrasion"]
+  },
+  "on_examination_findings": {
+    "o/e - ecchymoses present": ["ecchymoses"],
+    "o/e - petechiae on skin": ["petechiae"],
+    "o/e - petechiae present": ["petechiae"],
+    "o/e - purulent pustules": ["purulent pustules"],
+    "o/e - pustules": ["pustules"],
+    "o/e - skin cyst present": ["skin cyst"],
+    "o/e - skin fissure": ["skin fissure"],
+    "o/e - vesicles present": ["vesicles"],
+    "on examination - follicular pustules": ["follicular pustules"],
+    "on examination - hemorrhagic bullae": ["hemorrhagic bullae"]
+  },
+  "rephrasing_synonyms": {
+    "acute-on-chronic dyshidrotic eczema of hands": ["dyshidrotic eczema of the hands"],
+    "animal bite - wound": ["animal bite wound"],
+    "snake bite - wound": ["snake bite wound"],
+    "b-cell cutaneous lymphoma": ["cutaneous b-cell lymphoma"],
+    "mixed diabetic ulcer - foot": ["diabetic foot ulcer"],
+    "non-melanin pigmentation due to exogenous substance (disorder)": ["exogenous pigmentation"],
+    "non-specific panniculitis": ["panniculitis"],
+    "sneddon-wilkinson disease": ["sneddon-wilkinson disease", "subcorneal pustular dermatosis"]
+  },
+  "noisy_labels": {
+    "rosai dorfman disease - i know rare, but i've seen a case like this unilateral.  rosacea supported bilateral further images": ["rosai-dorfman disease"]
+  }
+}
