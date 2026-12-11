@@ -1,0 +1,23 @@
+# Secrets
+.env
+.cache/
+
+# Data
+/Data/
+/DataEvaluation/
+/MIDL/
+/DataExtraction/skinmapSCIN.csv
+/DiseaseLevelAnalysis/skinmap_images.json
+*.npy
+*.npz
+
+# Old work
+/KEPT/
+/Removal/
+/Representations/
+
+# System files
+derm_reference/
+.venv/
+__pycache__/
+.DS_Store
