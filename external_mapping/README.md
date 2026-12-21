@@ -1,53 +1,68 @@
 # Dermatology terminology mapping
 
-Skin conditions may be referred to by different names across datasets and
-resources. To ensure consistency across analyses, disease names are harmonized
-by mapping equivalent terms to a shared concept identifier. This prevents
-the same condition from being treated as multiple distinct diseases and
-enables reliable comparisons across resources.
+DDxLens assigns a shared **concept ID** to equivalent skin condition labels so
+that analyses can count the same condition consistently across datasets.
 
-For example, "hives" and "urticaria" are mapped to the same concept ID
-('DDX:C000547'), ensuring that both terms are treated as the same condition
-throughout the analyses.
+This release maps **3,250 source labels** to **940 concepts** across SCIN,
+Derm-DDx, and the labelled collections in SkinMap.
 
-In this version we realesed **3250 source-label mapping covering 940 concepts*** from following
-- SCIN
-- Derm-DDx
-- SkinMap Label collection
+## How labels match
 
-The concept IDs, accepted ICD codes, mapping statuses and disease-component links are unchanged from the evaluated internal mapping. No new clinical mapping decisions were made during cleanup.
+Derm1M uses `hives` where SCIN uses `Urticaria`. Both labels share a concept ID.
+The mapping also preserves differences in specificity, as the two eczema
+examples show.
 
-## File Info
-- 
+| Source | Original label | Preferred name | Concept ID |
+| --- | --- | --- | --- |
+| Derm1M (SkinMap) | hives | Urticaria | `DDX:C000547` |
+| SCIN | Urticaria | Urticaria | `DDX:C000547` |
+| SCIN | Eczema | Eczema, unspecified | `DDX:C000365` |
+| PASSION (SkinMap) | atopic eczema | Atopic dermatitis | `DDX:C000117` |
 
-## Files
-- source_term_mapping.csv : It contains mappings,codes, review status and evidence links.
-- (source_lookups.json, mapping.py): Disease mapping files
-- release.json : version, counts, omissions and checksums.
-- (THIRD_PARTY_NOTICES.md,SCIN-LICENSE.txt) : source attribution and terms.
+## Look up a label in Python
 
-Book-specific files, unresolved labels/captions, administrative entries, old compatibility exports, occurrence counts and official ICD descriptions are excluded. The complete internal mapping is preserved separately. This package contains terminology mappings, not differential lists, images or patient annotations.
-
-## Usage
+Run this example from the repository root. Copy the exact `source` and
+`raw_term` values from [the mapping table](source_term_mapping.csv), including
+capitalization.
 
 ```python
 from external_mapping.mapping import Mapping
 
-m = Mapping()
-record = m.lookup("SCIN_raw_weighted", "Eczema")
-concept_id = (record or {}).get("matching_concept_id")
+mapping = Mapping()
+record = mapping.lookup("SkinMap:Derm1M", "hives")
+
+if record is not None:
+    print(record["preferred_label"], record["matching_concept_id"])
+    # Urticaria DDX:C000547
 ```
 
-<!-- In the existing notebooks, replace the absolute mapping-folder path with the repository's `mapping/` directory. Keep their existing `from mapping import Mapping` import when that directory is on `sys.path`.
+- **Compare labels** using `matching_concept_id`. By default, it equals the
+  original `concept_id`. The optional `accepted_icd_code` may be blank even
+  when a label has a concept ID.
+- **Handle missing labels** by checking for `None`. The lookup is case-sensitive
+  and does not guess a match. When mapping a list, `map_annotations()` keeps
+  unmatched entries in their original positions as `None`.
 
-Match through `concept_id`, not a three-character ICD category. `accepted_icd_code` is a classification attribute and can be blank even when the concept is mapped. Broad and compound labels remain distinct. Use `disease_component=True` only when deliberately pooling qualified labels by their disease component, and retain `matching_role`.
+## Files
 
-An omitted or unseen term returns `None`. Check the result before indexing it, as in the example. `map_annotations` preserves list order and length, with `None` in unmatched positions. No fuzzy matching or splitting of compound labels is performed. Source namespaces with no retained terms remain empty dictionaries.
+| File | Contents |
+| --- | --- |
+| [source_term_mapping.csv](source_term_mapping.csv) | Original labels, concept IDs, ICD codes, review status, and evidence links |
+| [mapping.py](mapping.py) | Python functions for looking up individual labels and lists |
+| [source_lookups.json](source_lookups.json) | Mapping records indexed by source and original label |
+| [release.json](release.json) | Release version, counts by source, omissions, and checksums |
+| [Third-party notices](THIRD_PARTY_NOTICES.md) and [SCIN license](SCIN-LICENSE.txt) | Source attribution and terms of use |
 
-**Book analyses need the separate complete private mapping:** use `Mapping(directory="path/to/private/mapping")`. Book calls on the cleaned package raise an explicit error. Obtaining the book alone does not recreate the curated entry mapping. The public package therefore supports the non-book analyses but does not by itself reproduce textbook comparisons. Do not upload the private mapping alongside this package.
+## Release scope
 
-## Interpretation and sharing
+The 11 December 2026 export preserves the concept IDs, accepted ICD codes,
+mapping statuses, and disease-component links from the internal mapping.
+No new clinical mapping decisions were made during cleanup. The mappings
+have not undergone clinical validation.
 
-The mapping was reviewed against source terminology and documentary references. **It has not been validated by dermatologists.** `retained_exact_name` means the source meaning was preserved, not that its clinical correctness was established. Eligibility flags and mapping status must remain available when forming analysis populations.
+This package contains terminology mappings only. It excludes images, patient
+annotations, differential diagnosis lists, and textbook mappings. Textbook
+analyses require the separate private mapping.
 
-Source material retains its own terms, documented in `THIRD_PARTY_NOTICES.md`. The project still needs to specify a licence for its original code and mapping contributions when publishing. No blanket licence over all source material is granted by this ZIP. --> -->
+The export also omits unresolved labels and captions, administrative entries,
+legacy compatibility files, occurrence counts, and official ICD descriptions.
