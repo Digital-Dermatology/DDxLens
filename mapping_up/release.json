@@ -1,0 +1,236 @@
+{
+  "release": "source-reviewed-2026-12-04-v1-clean-2026-12-11",
+  "parent_release": "source-reviewed-2026-12-04-v1",
+  "clinical_validation": "not_performed",
+  "included_records": 3250,
+  "included_concepts": 940,
+  "omitted_records": 26893,
+  "source_counts": {
+    "book_heading": {
+      "original_records": 847,
+      "included_records": 0,
+      "omitted_records": 847
+    },
+    "book_alternative": {
+      "original_records": 3284,
+      "included_records": 0,
+      "omitted_records": 3284
+    },
+    "book_alias": {
+      "original_records": 261,
+      "included_records": 0,
+      "omitted_records": 261
+    },
+    "SCIN_raw_weighted": {
+      "original_records": 370,
+      "included_records": 368,
+      "omitted_records": 2
+    },
+    "DermDDx_condition_vocabulary": {
+      "original_records": 419,
+      "included_records": 419,
+      "omitted_records": 0
+    },
+    "DermDDx_raw_selectors": {
+      "original_records": 274,
+      "included_records": 274,
+      "omitted_records": 0
+    },
+    "SCIN_processed": {
+      "original_records": 374,
+      "included_records": 348,
+      "omitted_records": 26
+    },
+    "DermDDx_processed": {
+      "original_records": 278,
+      "included_records": 273,
+      "omitted_records": 5
+    },
+    "Fitzpatrick_original_labels": {
+      "original_records": 114,
+      "included_records": 70,
+      "omitted_records": 44
+    },
+    "SkinMap:ISIC-challenge-2024": {
+      "original_records": 2,
+      "included_records": 0,
+      "omitted_records": 2
+    },
+    "SkinMap:ISIC-challenge-2016": {
+      "original_records": 3,
+      "included_records": 0,
+      "omitted_records": 3
+    },
+    "SkinMap:ISIC-challenge-2017": {
+      "original_records": 2,
+      "included_records": 0,
+      "omitted_records": 2
+    },
+    "SkinMap:ISIC-challenge-2018": {
+      "original_records": 3,
+      "included_records": 0,
+      "omitted_records": 3
+    },
+    "SkinMap:ISIC-challenge-2020": {
+      "original_records": 3,
+      "included_records": 0,
+      "omitted_records": 3
+    },
+    "SkinMap:ISIC-others": {
+      "original_records": 3,
+      "included_records": 0,
+      "omitted_records": 3
+    },
+    "SkinMap:ISIC-challenge-2019": {
+      "original_records": 3,
+      "included_records": 0,
+      "omitted_records": 3
+    },
+    "SkinMap:Fitzpatrick17k": {
+      "original_records": 114,
+      "included_records": 70,
+      "omitted_records": 44
+    },
+    "SkinMap:HAM10000": {
+      "original_records": 6,
+      "included_records": 3,
+      "omitted_records": 3
+    },
+    "SkinMap:SD128": {
+      "original_records": 123,
+      "included_records": 69,
+      "omitted_records": 54
+    },
+    "SkinMap:PASSION": {
+      "original_records": 44,
+      "included_records": 23,
+      "omitted_records": 21
+    },
+    "SkinMap:DermaCompass": {
+      "original_records": 84,
+      "included_records": 44,
+      "omitted_records": 40
+    },
+    "SkinMap:DermaCon-IN": {
+      "original_records": 245,
+      "included_records": 144,
+      "omitted_records": 101
+    },
+    "SkinMap:Derm7pt": {
+      "original_records": 16,
+      "included_records": 5,
+      "omitted_records": 11
+    },
+    "SkinMap:PH2": {
+      "original_records": 3,
+      "included_records": 2,
+      "omitted_records": 1
+    },
+    "SkinMap:MED-NODE": {
+      "original_records": 2,
+      "included_records": 1,
+      "omitted_records": 1
+    },
+    "SkinMap:SkinCAP": {
+      "original_records": 178,
+      "included_records": 97,
+      "omitted_records": 81
+    },
+    "SkinMap:SCIN": {
+      "original_records": 211,
+      "included_records": 193,
+      "omitted_records": 18
+    },
+    "SkinMap:CAN2000": {
+      "original_records": 2,
+      "included_records": 0,
+      "omitted_records": 2
+    },
+    "SkinMap:CAN5600": {
+      "original_records": 2,
+      "included_records": 0,
+      "omitted_records": 2
+    },
+    "SkinMap:DermNet": {
+      "original_records": 367,
+      "included_records": 135,
+      "omitted_records": 232
+    },
+    "SkinMap:Derm1M": {
+      "original_records": 22320,
+      "included_records": 616,
+      "omitted_records": 21704
+    },
+    "SkinMap:PAD-UFES-20": {
+      "original_records": 6,
+      "included_records": 5,
+      "omitted_records": 1
+    },
+    "SkinMap:DDI": {
+      "original_records": 78,
+      "included_records": 40,
+      "omitted_records": 38
+    },
+    "SkinMap:Daffodil": {
+      "original_records": 5,
+      "included_records": 3,
+      "omitted_records": 2
+    },
+    "SkinMap:HIBA": {
+      "original_records": 10,
+      "included_records": 7,
+      "omitted_records": 3
+    },
+    "SkinMap:MSKCC": {
+      "original_records": 27,
+      "included_records": 18,
+      "omitted_records": 9
+    },
+    "SkinMap:MILK10k": {
+      "original_records": 34,
+      "included_records": 13,
+      "omitted_records": 21
+    },
+    "SkinMap:BALD": {
+      "original_records": 3,
+      "included_records": 0,
+      "omitted_records": 3
+    },
+    "SkinMap:DERM12345": {
+      "original_records": 23,
+      "included_records": 10,
+      "omitted_records": 13
+    }
+  },
+  "selection": "Non-book records with an assigned concept_id. No new mapping decisions.",
+  "omitted_material": [
+    "book source namespaces and entry index",
+    "unmapped and administrative records",
+    "raw unresolved captions",
+    "legacy compatibility exports",
+    "source occurrence counts",
+    "official ICD descriptions"
+  ],
+  "parent_files_sha256": {
+    "book_entry_mapping.json": "e85b938fe7fcb870f103298df07e2ccb1b0c3c599eeafa43edd1b2610a4a9f51",
+    "book_icd_mapping.json": "a895a982ff8f26621e17d308e5cadce2504ebf46360368fe8d2ba12cefad7360",
+    "concepts.json": "8fe2b1886b8cb110e4cdb889906ce3ad7c980ec20586b0c680d28318dc68f193",
+    "evidence.json": "fb1708304f991d22c0f5b205d0b717d68f563ef58cf8956fbe29bf9242d5b789",
+    "icd_decisions.csv": "14f2fb9ffdb8d4b5a6f3e0956bd5263e96121bdc64cba5d8746bf52c46ebb50d",
+    "mapping.py": "070496375a359c9ee540ff2bf33f14825165a0ef25e6b1421f3c7c53d9d990f5",
+    "release_summary.json": "46a809256d27df7ed0f780c82adbe3e0785d6c4d10f88c6ec5e23ff1b757eb5e",
+    "scope_decisions.json": "fd0ba1ec7b0b1c5cf8b141736c75e42a814dd5f7e9e350609cb093ea0859bf85",
+    "skinmap_icd10_lookup.csv": "f3206b35771dc240b955bd97bfa5437b3552d5fce56ac67fa85cad197db66e59",
+    "skinmap_icd10_lookup_status.csv": "83085f5b98f67f018bfa84cf51df49cf8ad5292e03872006a7d03114ef2d187b",
+    "source_lookups.json": "f0532643b4234c068c0b8d7c21fb73e73a5e9704df6596bf531fecec716f0657",
+    "source_term_mapping.csv": "a4d49b54db209834dcef5e5c9d0a4c010b13dd28a037b2b459779e4b5d5c56fb"
+  },
+  "files_sha256": {
+    "README.md": "b2330608e37afcdfc1c773e81e6b60d7c2e25c29970777eba465f64344ad8e9e",
+    "THIRD_PARTY_NOTICES.md": "11120ce2cb0b98c65f88c493c9803ca6596e6aada3304c0db1cc623eecea0d77",
+    "SCIN-LICENSE.txt": "e29f7f0a84f0ad50e4920fa195e852bcd14c9e8b9e6c899ce9e3276be0b75da4",
+    "mapping.py": "5856c2c52619549b26d132481e6add7450dd8186f1791ef4ad9637b31e9a6c1e",
+    "source_term_mapping.csv": "c548b27e3f236899dc533096637e69eeb432a0efb6a8c78e22de5f9d8e6270aa",
+    "source_lookups.json": "74eb0bfad1c6d4d1c1c1e962e672c33eaa2bee947bdacd701a3c6640cc9fbf14"
+  }
+}
