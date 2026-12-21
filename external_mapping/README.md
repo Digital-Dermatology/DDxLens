@@ -55,7 +55,7 @@ if record is not None:
 
 ## Release scope
 
-The 11 December 2026 export preserves the concept IDs, accepted ICD codes,
+This public release preserves the concept IDs, accepted ICD codes,
 mapping statuses, and disease-component links from the internal mapping.
 No new clinical mapping decisions were made during cleanup. The mappings
 have not undergone clinical validation.
